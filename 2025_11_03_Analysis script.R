@@ -40,6 +40,9 @@ data <- data %>%
   ) %>%
   ungroup()
 
+# Remove rows with NA values
+data <- na.omit(data)
+
 # ============================================================
 # 3️⃣ FIND FINAL Y POSITION (END OF EACH TRAJECTORY)
 # ============================================================

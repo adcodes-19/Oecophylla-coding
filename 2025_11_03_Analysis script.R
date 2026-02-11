@@ -14,7 +14,7 @@ library(dplyr)     # for data manipulation
 setwd("/Users/anoushkadasgupta/Documents/ASU/Research/Oecophylla work/Townsville 2024 Data/Analysis/tree 6")
 
 # Specify which file to load
-filename <- "tree 6 Coordinates.csv"
+filename <- "tree 7 Coordinates.csv"
 
 # Load the CSV
 data <- read.csv(filename, header = TRUE)
